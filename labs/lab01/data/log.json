@@ -1,0 +1,12 @@
+[
+    {
+        "event": "login",
+        "user": "admin",
+        "result": "success",
+        "timestamp": "2026-10-05 11:53:23",
+        "args": [
+            "admin"
+        ],
+        "kwargs": {}
+    }
+]
